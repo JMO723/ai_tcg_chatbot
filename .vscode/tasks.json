@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Open PowerShell terminal",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-NoExit"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
