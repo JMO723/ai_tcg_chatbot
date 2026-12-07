@@ -1,0 +1,33 @@
+
+/* Center the card name */
+#tcg-chatbot .message h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Center the card image */
+#tcg-chatbot .message img {
+    display: block;
+    margin: 15px auto;
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* Center the set name underneath the image */
+#tcg-chatbot .message p:has(> em:only-child) {
+    text-align: center;
+}
+
+/* Keep section headings left-aligned */
+#tcg-chatbot .message h3 {
+    text-align: left;
+    margin-top: 24px;
+}
+
+/* Expand the pricing table */
+#tcg-chatbot .message table {
+    width: 100%;
+}
